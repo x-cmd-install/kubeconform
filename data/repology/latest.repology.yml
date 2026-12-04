@@ -154,6 +154,17 @@
     - github@j4m3s.eu
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kubeconform
+  visiblename: kubeconform
+  version: 0.8.0
+  origversion: null
+  status: newest
+  summary: FAST Kubernetes manifests validator, with support for Custom Resources
+  maintainers:
+    - github@j4m3s.eu
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: kubeconform
   visiblename: kubeconform
@@ -181,17 +192,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: kubeconform
-  binname: kubeconform
-  visiblename: kubeconform
-  version: 0.7.0
-  origversion: 0.7.0-2
-  status: outdated
-  summary: FAST Kubernetes manifests validator, with support for Custom Resources!
-  licenses:
-    - Apache
 - repo: scoop
   subrepo: main
   binname: kubeconform
