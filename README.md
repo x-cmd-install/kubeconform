@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,285 · **Forks**: 192 · **Open issues**: 189 · **Contributors**: 39
+- **Stars**: 3,286 · **Forks**: 192 · **Open issues**: 189 · **Contributors**: 39
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 7 | 0 | 3 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 10 | 0 | 4 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 12 | 0 | 5 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 17 | 0 | 8 | 0 |
-| 360d | 2025-12-19 | 1 | 7 | 18 | 1 | 10 | 8 |
-| last720d | 2024-12-24 | 2 | 16 | 23 | 7 | 26 | 16 |
+| 30d | 2026-11-15 | 0 | 0 | 7 | 0 | 3 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 8 | 0 | 3 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 12 | 0 | 5 | 0 |
+| last180d | 2026-06-18 | 0 | 0 | 17 | 0 | 8 | 0 |
+| 360d | 2025-12-20 | 1 | 7 | 18 | 1 | 10 | 8 |
+| last720d | 2024-12-25 | 2 | 16 | 23 | 7 | 26 | 16 |
 
 ## Release assets
 
@@ -77,18 +77,6 @@ Lowest-scoring checks:
 | [kubeconform-windows-amd64.zip](https://github.com/yannh/kubeconform/releases/download/v0.8.0/kubeconform-windows-amd64.zip) | 7.3 MiB | `native/win/x64` |
 | [kubeconform-windows-arm64.zip](https://github.com/yannh/kubeconform/releases/download/v0.8.0/kubeconform-windows-arm64.zip) | 6.6 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **21** distros on [repology.org](https://repology.org/project/kubeconform). **9** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.7.0` | ⚠️ outdated |
-| Homebrew | `0.8.0` | ✅ latest |
-| Nix unstable | `0.8.0` | ✅ latest |
-| Alpine edge | `0.7.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.8.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for kubeconform lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubeconform` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +86,4 @@ Install metadata for kubeconform lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:55:05Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:45:36Z._
