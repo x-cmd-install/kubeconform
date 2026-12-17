@@ -185,7 +185,7 @@
     - kubeconform-debugsource
   visiblename: kubeconform
   version: 0.8.0
-  origversion: 0.8.0-1.3
+  origversion: 0.8.0-1.4
   status: newest
   summary: A fast Kubernetes manifests validator, with support for custom resources
   licenses:
