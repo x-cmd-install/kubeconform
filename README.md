@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,301 · **Forks**: 194 · **Open issues**: 191 · **Contributors**: 39
+- **Stars**: 3,302 · **Forks**: 194 · **Open issues**: 192 · **Contributors**: 39
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 117 · **Open PRs**: 39 · **Closed issues**: 121 · **Open issues**: 70 · **Commits**: 407
+- **Releases**: 33 · **Merged PRs**: 117 · **Open PRs**: 39 · **Closed issues**: 121 · **Open issues**: 71 · **Commits**: 407
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 4 | 0 | 2 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 9 | 0 | 5 | 0 |
-| 90d | 2026-10-03 | 0 | 0 | 11 | 0 | 7 | 0 |
-| last180d | 2026-07-05 | 0 | 0 | 17 | 0 | 10 | 0 |
-| 360d | 2026-01-06 | 1 | 7 | 19 | 1 | 12 | 0 |
-| last720d | 2025-01-11 | 2 | 16 | 24 | 7 | 28 | 16 |
+| 30d | 2026-12-03 | 0 | 0 | 4 | 0 | 3 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 9 | 0 | 6 | 0 |
+| 90d | 2026-10-04 | 0 | 0 | 11 | 0 | 8 | 0 |
+| last180d | 2026-07-06 | 0 | 0 | 17 | 0 | 11 | 0 |
+| 360d | 2026-01-07 | 1 | 7 | 19 | 1 | 13 | 8 |
+| last720d | 2025-01-12 | 2 | 16 | 24 | 7 | 29 | 16 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for kubeconform lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:28:17Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:07:27Z._
